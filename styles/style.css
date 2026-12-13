@@ -27,15 +27,9 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
     --color-accent: #56bdeb;
     --color-accent-light: #d0f0ff;
-    --color-border: #c9e6f4;
-    --color-shadow: rgba(25, 105, 145, 0.09);
 
     background: var(--color-bg);
     font-family: sans-serif, serif;
-}
-
-* {
-    box-sizing: border-box;
 }
 
 body {
@@ -100,12 +94,11 @@ a {
 .content-light {
     color: #000000;
     background: #ffffff;
-    box-shadow: 0 4px 18px var(--color-shadow);
 }
 
 .content-light .content-info {
     color: #ffffff;
-    background: #123449;
+    background: #000000;
 }
 
 .content-dark {
